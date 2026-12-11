@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos - Tandem</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <header><img src="logo-tandem.svg" alt="" width="40"><h1>TANDEM</h1><a href="login.html">Salir</a></header>
+  <main>
+    <section id="proyectos">
+      <h2>Mis proyectos</h2>
+
+      <form id="form-proyecto">
+        <label for="nombre-proyecto">Nombre del proyecto</label>
+        <input id="nombre-proyecto" required maxlength="120">
+        <button type="submit">Crear proyecto</button>
+      </form>
+
+      <div id="lista-proyectos"></div>
+    </section>
+    <section id="tablero" hidden>
+      <button id="volver" type="button">Volver a proyectos</button>
+      <h2 id="titulo-proyecto"></h2>
+
+      <form id="form-tarjeta">
+        <label for="nombre-tarjeta">Nueva tarea</label>
+        <input id="nombre-tarjeta" required maxlength="120">
+        <button type="submit">Añadir tarjeta</button>
+      </form>
+
+      <form id="form-editar" hidden>
+        <label for="titulo-editar">Editar tarea</label>
+        <input id="titulo-editar" required maxlength="120">
+        <button type="submit">Guardar</button>
+        <button id="cancelar-edicion" type="button">Cancelar</button>
+      </form>
+      <div id="confirmar-borrado" hidden>
+        <p>¿Borrar esta tarjeta?</p>
+        <button id="borrar-tarjeta" type="button">Si, borrar</button>
+        <button id="cancelar-borrado" type="button">Cancelar</button>
+      </div>
+
+      <div class="columnas">
+        <section class="columna"><h3>Por hacer</h3><div id="columna-0" class="lista-tarjetas"></div></section>
+        <section class="columna"><h3>En progreso</h3><div id="columna-1" class="lista-tarjetas"></div></section>
+        <section class="columna"><h3>Hecho</h3><div id="columna-2" class="lista-tarjetas"></div></section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
